@@ -29,6 +29,17 @@ A read-only system activity monitor for macOS. It never kills, signals or change
 
 Open the DMG and drag Vytrix to Applications.
 
+### Uninstall
+
+Quit Vytrix (closing the window keeps it in the menu bar) and move `Vytrix.app` to the Trash. To remove its data as well:
+
+```sh
+rm -rf ~/Library/Application\ Support/Vytrix     # sample history and, if present, a saved licence key file
+defaults delete dev.zyvor.vytrix                  # settings
+```
+
+If you saved a licence key, also delete the `dev.zyvor.vytrix.licence` item in Keychain Access.
+
 ## See it
 
 *Screenshots are the native app on simulated telemetry (demo data).*

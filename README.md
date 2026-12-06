@@ -10,9 +10,9 @@ A read-only system activity monitor for macOS. It never kills, signals or change
 
 <br />
 
-**[Download the 30-day trial](https://github.com/zyvorai/vytrix/releases/tag/v0.9.0)** &nbsp;·&nbsp; [Website](https://zyvorai.github.io/vytrix/) &nbsp;·&nbsp; [Buy a licence](https://zyvor.dev/buy)
+**[Download the 30-day trial](https://github.com/zyvorai/vytrix/releases/tag/v0.9.1)** &nbsp;·&nbsp; [Website](https://zyvorai.github.io/vytrix/) &nbsp;·&nbsp; [Buy a licence](https://zyvor.dev/buy)
 
-`Vytrix-0.9.0.dmg` · macOS 26 or later, Apple silicon only · Developer ID signed and notarized
+`Vytrix-0.9.1.dmg` · macOS 26 or later, Apple silicon only · Developer ID signed and notarized
 
 </div>
 
@@ -22,7 +22,7 @@ A read-only system activity monitor for macOS. It never kills, signals or change
 
 | | |
 | --- | --- |
-| **Get it** | [Vytrix 0.9.0](https://github.com/zyvorai/vytrix/releases/tag/v0.9.0): `Vytrix-0.9.0.dmg` (the SHA-256 is in the release notes and in `Vytrix-0.9.0.dmg.sha256`) |
+| **Get it** | [Vytrix 0.9.1](https://github.com/zyvorai/vytrix/releases/tag/v0.9.1): `Vytrix-0.9.1.dmg` (the SHA-256 is in the release notes and in `Vytrix-0.9.1.dmg.sha256`) |
 | **Trial key** | The app runs without a key. For a 30-day trial key, email **sales@zyvor.dev**. No data is lost when it ends; a commercial license is required to keep using it |
 | **Requirements** | macOS 26 or later, Apple silicon only. Needs Python 3.10 or newer on your Mac for the collector (for example `brew install python`), or a collector running elsewhere |
 | **Notarized** | Developer ID signed and notarized by Apple |

@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.9.1 - 2026-12-06
+
+- The Projects view is no longer empty on a Mac: the bundled collector now reports each process's project folder.
+- A remote collector that cannot be reached now names the host and port and what to check; an HTTP 404 says the address is probably not a Vytrix collector. Connecting to a remote collector no longer waits for a local one to start, shows "Connecting…", and offers Try Again.
+- The status shown without a licence key now says that use requires a paid order (evaluation falls under a paid order), matching the Zyvor Production Licence v2.0.
+- Vytrix now quits on kill, logout or Ctrl-C while a sheet such as Connect is open.
+- Release builds staple the notarization ticket to the app as well, so the first launch works offline.
+
 ## v0.9.0 - 2026-11-19
 
 The Mac app, notarized, with a 30-day trial. Requires macOS 26 or later.

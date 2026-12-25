@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/social/vytrix-banner-dark.png">
-  <img src="docs/social/vytrix-banner-light.png" width="840" alt="Vytrix: see what your Mac is doing. A read-only system activity monitor.">
-</picture>
+<img src="docs/assets/hero.svg" width="100%" alt="Vytrix: see what your Mac is doing. A read-only system activity monitor.">
 
 [![Release](https://img.shields.io/github/v/release/zyvorai/vytrix?label=release&color=0071e3)](https://github.com/zyvorai/vytrix/releases)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)

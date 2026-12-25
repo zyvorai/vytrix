@@ -1,33 +1,33 @@
 <div align="center">
 
-<img src="social/og.png" width="840" alt="Zyvor Vytrix: see what your machine is really doing. Native app window showing the Overview with demo data." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/social/vytrix-banner-dark.png">
+  <img src="docs/social/vytrix-banner-light.png" width="840" alt="Vytrix: see what your Mac is doing. A read-only system activity monitor.">
+</picture>
 
-# Vytrix
+[![Release](https://img.shields.io/github/v/release/zyvorai/vytrix?label=release&color=0071e3)](https://github.com/zyvorai/vytrix/releases)
+[![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
 
-### See what your machine is really doing.
-
-A read-only system activity monitor for macOS. It never kills, signals or changes anything.
-
-<br />
-
-**[Download the 30-day trial](https://github.com/zyvorai/vytrix/releases/tag/v0.9.1)** &nbsp;·&nbsp; [Website](https://zyvorai.github.io/vytrix/) &nbsp;·&nbsp; [Buy a licence](https://zyvor.dev/buy)
-
-`Vytrix-0.9.1.dmg` · macOS 26 or later, Apple silicon only · Developer ID signed and notarized
+[Quickstart](#quickstart) &nbsp;·&nbsp; [Download](https://github.com/zyvorai/vytrix/releases/latest) &nbsp;·&nbsp; [Website](https://zyvorai.github.io/vytrix/) &nbsp;·&nbsp; [Documentation](docs/README.md)
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/ux/native-dark-overview.png">
+  <img alt="The Overview of the native app, showing simulated demo data." src="docs/ux/native-light-overview.png">
+</picture>
 
-## Download (trial)
+*The screenshot is the native app on simulated telemetry (demo data).*
 
-| | |
-| --- | --- |
-| **Get it** | [Vytrix 0.9.1](https://github.com/zyvorai/vytrix/releases/tag/v0.9.1): `Vytrix-0.9.1.dmg` (the SHA-256 is in the release notes and in `Vytrix-0.9.1.dmg.sha256`) |
-| **Trial key** | The app runs without a key. For a 30-day trial key, email **sales@zyvor.dev**. No data is lost when it ends; a commercial license is required to keep using it |
-| **Requirements** | macOS 26 or later, Apple silicon only. Needs Python 3.10 or newer on your Mac for the collector (for example `brew install python`), or a collector running elsewhere |
-| **Notarized** | Developer ID signed and notarized by Apple |
+<a id="download-trial"></a>
 
-Open the DMG and drag Vytrix to Applications.
+## Quickstart
+
+1. You need macOS 26 or later on Apple silicon (no Intel build), and Python 3.10 or newer for the collector (for example `brew install python`), or a collector running elsewhere.
+2. Download the DMG from the [latest release](https://github.com/zyvorai/vytrix/releases/latest). It is Developer ID signed and notarized, and its SHA-256 is in the release notes.
+3. Open it and drag Vytrix to Applications.
+
+The app runs without a key. For a 30-day trial key, email **sales@zyvor.dev**.
 
 ### Uninstall
 
@@ -40,63 +40,36 @@ defaults delete dev.zyvor.vytrix                  # settings
 
 If you saved a licence key, also delete the `dev.zyvor.vytrix.licence` item in Keychain Access.
 
-## See it
+## What you get
 
-*Screenshots are the native app on simulated telemetry (demo data).*
+| Feature | What it does |
+|---|---|
+| **Overview** | CPU, memory, disk, network and the busiest applications. A counter that is not available is shown as absent, never as zero. |
+| **Applications** | Processes grouped by executable or `.app` bundle, with a process inspector and CSV export. |
+| **Containers and projects** | Container state, CPU, memory and ports from read-only calls; listening ports tied to the project folder. |
+| **Capacity outlook** | Local trend and anomaly detection with a time-to-limit estimate for CPU, memory and disk. |
+| **Alerts** | Thresholds on CPU, memory, disk and containers. Notifications are informational. |
+| **Menu bar** | CPU, host totals, alert count and the busiest apps. |
+| **Read-only and local-first** | It never kills, signals or changes anything, and history stays on your Mac. |
 
-| Overview | Applications |
-| --- | --- |
-| <img src="docs/ux/native-dark-overview.png" alt="Overview, dark, demo data" width="420" /> | <img src="docs/ux/native-dark-applications.png" alt="Applications view, dark, demo data" width="420" /> |
-| <img src="docs/ux/native-light-overview.png" alt="Overview, light, demo data" width="420" /> | <img src="docs/ux/native-light-applications.png" alt="Applications view, light, demo data" width="420" /> |
+## Limits
 
-| Containers | Projects | Alerts |
-| --- | --- | --- |
-| <img src="docs/ux/native-light-containers.png" alt="Containers view, light, demo data" width="280" /> | <img src="docs/ux/native-light-projects.png" alt="Projects view, light, demo data" width="280" /> | <img src="docs/ux/native-light-alerts.png" alt="Alerts view, light, demo data" width="280" /> |
-
-## What it does
-
-- **Overview:** CPU, memory, disk and network and the busiest applications on one screen. A counter that is not available is shown as absent, never as zero.
-- **Applications:** processes grouped by executable or `.app` bundle, with CPU and memory per application and a process sheet.
-- **Containers:** state, CPU, memory against the limit and published ports, from read-only calls.
-- **Projects:** listening ports tied to the application and its project folder.
-- **Alerts:** thresholds on CPU, memory, disk and containers, at a level you set. Notifications are informational; Vytrix does not act on any alert.
-- **Menu bar:** CPU, host totals, alert count and the busiest apps; closing the window keeps Vytrix in the menu bar.
-- **Read-only and local-first:** it never kills, signals or changes anything, and history stays on your Mac.
-
-### New in 0.9.0
-
-- Capacity outlook: local trend and anomaly detection with a time-to-limit estimate for CPU, memory and disk
-- Process inspector
-- CSV export of Applications
-- Menu bar disk and battery rows
-
-See the [changelog](CHANGELOG.md).
-
-## Requirements and limits
-
-- macOS 26 or later, Apple silicon only (no Intel build).
-- Python 3.10 or newer (for example `brew install python`) for the collector, or a collector running elsewhere. Without it the app shows "Vytrix needs Python 3.10 or newer" and how to install it.
 - App memory is RSS. GPU, fans, audio and Bluetooth are not collected in this release, and per-app bandwidth is not collected.
 - Container CPU and memory on macOS are relative to the Linux VM that runs Docker or Podman, not to the Mac.
+
+## Documentation
+
+| Topic | Pages |
+|---|---|
+| Start | [Website](https://zyvorai.github.io/vytrix/) · [All pages](docs/README.md) |
+| Licence | [Commercial licence](docs/COMMERCIAL-LICENSE.md) |
+| Project | [Changelog](CHANGELOG.md) · [Security](SECURITY.md) |
 
 ## Trial and licence
 
 - The app runs without a key. For a 30-day trial key, email sales@zyvor.dev. No data is lost when it ends; a commercial license is required to keep using it.
 - **Licence:** INR 1,999 per Mac per year incl. 18% GST in India (about US$20 excl. tax outside India); teams of 5+ Macs INR 1,699 per Mac (about US$17), minimum INR 8,495 (about US$86). [Buy](https://zyvor.dev/buy#vytrix); 30-day trial above. Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking; international cards work (charged in rupees); or request a US-dollar invoice by bank transfer. Custom pricing: contact sales@zyvor.dev. Earlier paid purchases keep their perpetual grant for versions released to date.
 - Terms: [docs/COMMERCIAL-LICENSE.md](docs/COMMERCIAL-LICENSE.md). Licensed under the [Zyvor Production Licence v2.0](LICENSE). See also [NOTICE](NOTICE).
-
-## Documentation
-
-| Doc | Topic |
-| --- | --- |
-| [Website](https://zyvorai.github.io/vytrix/) | The product page |
-| [docs/README.md](docs/README.md) | Index of the documentation |
-| [Commercial licence](docs/COMMERCIAL-LICENSE.md) | Annual production licence terms and the legacy Supporter grant |
-| [Changelog](CHANGELOG.md) · [Security](SECURITY.md) | Release notes, reporting (security@zyvor.dev) |
-
-**The Vytrix source code is private.** This repository holds the documentation, website and downloads.
-
-Copyright © 2026 Zyvor AI Labs Private Limited · [zyvor.dev](https://zyvor.dev)
 
 ## License
 

@@ -62,12 +62,14 @@ If you saved a licence key, also delete the `dev.zyvor.vytrix.licence` item in K
 | Licence | [Commercial licence](docs/COMMERCIAL-LICENSE.md) |
 | Project | [Changelog](CHANGELOG.md) · [Security](SECURITY.md) |
 
-## Trial and licence
+## Licence
 
-- The app runs without a key. For a 30-day trial key, email sales@zyvor.dev. No data is lost when it ends; after the trial, up to 3 devices are free for your own internal operations, production included, under the [Free Use Addendum](FREE-USE-ADDENDUM.md); any other continued use needs a commercial license beyond the free grants of the [Free Use Addendum](FREE-USE-ADDENDUM.md).
-- **Licence:** INR 1,999 per Mac per year incl. 18% GST in India (about US$20 excl. tax outside India); teams of 5+ Macs INR 1,699 per Mac (about US$17), minimum INR 8,495 (about US$86). [Buy](https://zyvor.dev/buy#vytrix); 30-day trial above. Prices: INR incl. 18% GST in India; US dollars excl. tax elsewhere (VAT, GST or sales tax added where applicable). Pay online by UPI, card or netbanking; international cards work (charged in rupees); or request a US-dollar invoice by bank transfer. Custom pricing: contact sales@zyvor.dev. Earlier paid purchases keep their perpetual grant for versions released to date.
-- Terms: [docs/COMMERCIAL-LICENSE.md](docs/COMMERCIAL-LICENSE.md). Licensed under the [Zyvor Production Licence v2.0](LICENSE). See also [NOTICE](NOTICE).
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-## License
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
 
-**Free, with no order** ([Vytrix Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. This applies where other text here says a paid order is needed.
+The app runs without a key; for a 30-day trial key write to sales@zyvor.dev. No data is lost when it ends. Earlier paid purchases keep their perpetual grant for versions released to date. Commercial licence terms: [docs/COMMERCIAL-LICENSE.md](docs/COMMERCIAL-LICENSE.md).

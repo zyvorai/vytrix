@@ -9,6 +9,8 @@
 
 </div>
 
+**A clear, honest view of your Mac that never touches what it watches.**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/ux/native-dark-overview.png">
   <img alt="The Overview of the native app, showing simulated demo data." src="docs/ux/native-light-overview.png">
@@ -39,15 +41,63 @@ If you saved a licence key, also delete the `dev.zyvor.vytrix.licence` item in K
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **Overview** | CPU, memory, disk, network and the busiest applications. A counter that is not available is shown as absent, never as zero. |
-| **Applications** | Processes grouped by executable or `.app` bundle, with a process inspector and CSV export. |
-| **Containers and projects** | Container state, CPU, memory and ports from read-only calls; listening ports tied to the project folder. |
-| **Capacity outlook** | Local trend and anomaly detection with a time-to-limit estimate for CPU, memory and disk. |
-| **Alerts** | Thresholds on CPU, memory, disk and containers. Notifications are informational. |
-| **Menu bar** | CPU, host totals, alert count and the busiest apps. |
-| **Read-only and local-first** | It never kills, signals or changes anything, and history stays on your Mac. |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Overview**
+
+CPU, memory, disk, network and the busiest applications. A counter that is not available is shown as absent, never as zero.
+
+</td>
+<td width="33%" valign="top">
+
+**Applications**
+
+Processes grouped by executable or `.app` bundle, with a process inspector and CSV export.
+
+</td>
+<td width="33%" valign="top">
+
+**Containers and projects**
+
+Container state, CPU, memory and ports from read-only calls; listening ports tied to the project folder.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Capacity outlook**
+
+Local trend and anomaly detection with a time-to-limit estimate for CPU, memory and disk.
+
+</td>
+<td width="33%" valign="top">
+
+**Alerts**
+
+Thresholds on CPU, memory, disk and containers. Notifications are informational.
+
+</td>
+<td width="33%" valign="top">
+
+**Menu bar**
+
+CPU, host totals, alert count and the busiest apps.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Read-only and local-first**
+
+It never kills, signals or changes anything, and history stays on your Mac.
+
+</td>
+</tr>
+</table>
 
 ## Limits
 

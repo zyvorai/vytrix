@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.9.2 - 2026-12-06
+
+- Connect: a token pasted with a trailing newline or space is trimmed instead of being rejected by the collector (HTTP 401).
+- Switching source (demo, This Mac, a remote collector, an imported file) no longer lets a reply still in flight from the old source land in the new one.
+- About Vytrix now names the Zyvor Production License v2.0, matching the licence in force.
+- Applications > Export CSV now says so when the file cannot be saved, instead of failing silently.
+
 ## v0.9.1 - 2026-12-06
 
 - The Projects view is no longer empty on a Mac: the bundled collector now reports each process's project folder.
